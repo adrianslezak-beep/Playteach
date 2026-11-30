@@ -62,6 +62,7 @@ jobs:
         with:
           name: Playteach-apk
           path: Playteach-*.apk
+          retention-days: 1
 
       - name: Publikuj w Releases
         uses: softprops/action-gh-release@v2
